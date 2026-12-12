@@ -1,6 +1,6 @@
 # Particle event publishers | Pat and wave signals
 
-SIT210 Task 3.3D · Particle firmware · Event-driven communication
+Particle firmware · Event-driven communication
 
 Two sketches publish distinct messages to the same Particle event channel. A successful publish triggers local LED feedback.
 
