@@ -1,3 +1,7 @@
+#ifndef SIGNAL_EVENT_NAME
+#define SIGNAL_EVENT_NAME "buddy-signal"
+#endif
+
 int Led = D7;
 
 void setup()
@@ -14,7 +18,7 @@ void blink()
     }
  void loop()
  {
-    if(Particle.publish("Deakin_RIOT_SIT210_Photon_Buddy", "pat")==true)
+    if(Particle.publish(SIGNAL_EVENT_NAME, "pat")==true)
     {
         int i = 0;
         while(i < 6 )
